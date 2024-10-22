@@ -6,6 +6,8 @@
     - [[Ranged attacks]]
     - [[Melee attacks]]
     - [[Retreating]]
+    - [[User variables]]
+* [[Action restrictor]]
 * [[The rifle]]
 * [[Emplacements]]
   - [[Machine gun]]
