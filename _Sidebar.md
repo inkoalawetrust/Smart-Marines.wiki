@@ -1,0 +1,11 @@
+## Wiki table of contents
+* [[Home]]
+* [[The future]]
+* [[The marines]]
+  - [[Marine]]
+    - [[Ranged attacks]]
+    - [[Melee attacks]]
+    - [[Retreating]]
+* [[The rifle]]
+* [[Emplacements]]
+  - [[Machine gun]]
