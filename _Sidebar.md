@@ -7,6 +7,7 @@
     - [[Melee attacks]]
     - [[Retreating]]
     - [[User variables]]
+    - [[Minor features]]
 * [[Action restrictor]]
 * [[The rifle]]
 * [[Emplacements]]
