@@ -1,0 +1,5 @@
+Smart Marines are a drop in mod resource for mapsets and mods, that adds a very smart marine NPC, among a few other things, (And more NPCs in the future) to GZDoom.
+
+Unlike vanilla Doom monsters, they move and behave VERY differently, running away from danger, dodging, taking cover, climbing, crouching, healing allies, and much more.
+
+This wiki serves as a reference for all the noteworthy features that the marines have. With some details on how they work (i.e marines will determine how far to run away from an enemy based on how dangerous they are).
