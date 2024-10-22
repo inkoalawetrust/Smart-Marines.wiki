@@ -1,5 +1,6 @@
-Editor Path: Marines/Marine Restriction Zone
-Class name: SM_ActionRestrictor
+#### Editor Path: Marines/Marine Restriction Zone
+#### Class name: SM_ActionRestrictor
+
 
 The mod comes with a special zone actor that can restrict what kinds of actions marines can perform, such as prevent marines in the area from being able to take cover.
 
