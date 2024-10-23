@@ -1,0 +1,3 @@
+When a marine acquires a new target, they will alert every KAI humanoid (Such as other marines) in a range defined by [[User variables|User_AlertRange]] around them, which is 512 map units by default. Making them begin chasing the marines' target as well. Allies that already have a target will not be alerted because they're busy already.
+
+In addition, the KAI_Humanoid members of any groups the marine is part of will be alerted too, regardless of range. So any NPC members of a squad the marine is part of will also be alerted, even if they're across the map, as long as they're a KAI_Humanoid.
