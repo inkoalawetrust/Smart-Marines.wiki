@@ -111,3 +111,6 @@ The exact opposite, a marine with blue armor. Is also actually visually colored 
 
 ### SM_GigaMarine
 A much stronger marine. They start with 200 health and 200 blue armor (So like a player who picked up a Megasphere), [[always spawn at the max height and width|https://github.com/inkoalawetrust/Smart-Marines/wiki/Marine#height-variation]], so they also have an extra 10HP on top of that. Have a berserk pack and light amp goggles. Have [+ALWAYSFAST](https://zdoom.org/wiki/Actor_flags#ALWAYSFAST). And are marked as THREAT_DANGEROUS instead of THREAT_ABOVENORMAL, which other marines are.
+
+## Easter eggs
+The mod has about a dozen little easter eggs attached to the marine NPC.
