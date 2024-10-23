@@ -82,6 +82,9 @@ When -fastmonsters is enabled or the specific marine is marked as fast. In addit
 
 Their reload and climb speed is also affected much more obscure [_SlowMonsters_](https://zdoom.org/wiki/MAPINFO/Skill_definition#SlowMonsters) mode.
 
+## Custom obituaries
+Marines have a variety of obituaries that will print when they kill a player, be it by accident or because they're an enemy. That is to say, they have different obituaries for if they shoot you, punt you into orbit, blow you up with a grenade, kill you with a grenades' shrapnel in particular, etc.
+
 ## Supported items
 Marines have the ability to actually use some of the items that players can, in a similar manner to how they work for players.
 
