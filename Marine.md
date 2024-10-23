@@ -57,7 +57,7 @@ Also, when a player orders them, they will automatically form a group with the p
 Idle marines can decide to give stimpacks to wounded nearby allies, both NPCs and players, with the latter taking precedence. They will go for the weakest ally in range to heal. And have a 40 second cooldown between giving stimpacks by default.
 
 ### [[Alerting allies]]
-When a marine acquires a new target, they will alert every KAI humanoid (Such as other marines) in a range defined by [[User variables|User_AlertRange]] around them, which is 512 map units by default. Making them begin chasing the marines' target as well. Allies that already have a target will not be alerted because they're busy already. In addition, the KAI_Humanoid members of any groups the marine is part of will be alerted too, regardless of range.
+When a marine acquires a new target, they will alert every KAI humanoid (Such as other marines) in a range defined by [[User_AlertRange|User variables]] around them, which is 512 map units by default. Making them begin chasing the marines' target as well. Allies that already have a target will not be alerted because they're busy already. In addition, the KAI_Humanoid members of any groups the marine is part of will be alerted too, regardless of range.
 
 ### [[Using emplacements]]
 ![](https://github.com/inkoalawetrust/Smart-Marines/blob/main/Sprites/Emplacements/Machine%20Gun/MTURB2B8.png)
