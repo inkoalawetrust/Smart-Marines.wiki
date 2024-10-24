@@ -34,6 +34,13 @@ The 3 round burst has decent accuracy. And is generally used at distances beyond
 #### Single shot
 Marines will fire a single shot if neither full auto nor burst will hit the target or any other enemies. This the most accurate fire mode of the three, with only about 1/3rd of the spread of full auto.
 
+### Reloading
+Marines need to reload their rifle after every 30 shots, generally, they will try [[to retreat|Retreating]] first if danger is in the area, instead of reloading out in the open. They can also reload while behind [[cover|Taking cover]].
+
+If their reloading is interrupted after they threw away their previous magazine, but they're interrupted by something, such as having to dodge, run away, or they got hurt by an attack. Then when they reload again, they will not play the whole reload sequence again and just skip to putting the new magazine in.
+
+When marines are idle, they will reload their rifle if it's at half ammo or less to have more ammo next time they attack something.
+
 ### Visually aiming up and down
 ![](https://github.com/inkoalawetrust/Smart-Marines/blob/main/Sprites/Attacks/Range/Aiming/MARFN2N8.png)![](https://github.com/inkoalawetrust/Smart-Marines/blob/main/Sprites/Attacks/Range/Aiming/MARFO2O8.png)![](https://github.com/inkoalawetrust/Smart-Marines/blob/main/Sprites/Attacks/Range/Aiming/MARFV2.png)![](https://github.com/inkoalawetrust/Smart-Marines/blob/main/Sprites/Attacks/Range/Aiming/MARFX2X8.png)![](https://github.com/inkoalawetrust/Smart-Marines/blob/main/Sprites/Attacks/Range/Aiming/MARFR2R8.png)![](https://github.com/inkoalawetrust/Smart-Marines/blob/main/Sprites/Attacks/Range/Aiming/MARFS2S8.png)
 
