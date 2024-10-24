@@ -14,3 +14,6 @@ However, they also check if each direction they're jumping at is actually valid,
 > Note: Detecting the actual vanilla Revenant rockets might be finnicky due to John Carmack implementing its' homing behavior in the worst way he could've thought of. This mainly works well with projectiles actually marked with +SEEKERMISSILE.
 
 If the incoming projectile the marine has decided to dodge is detected as a homing projectile. Then instead of jumping out of its' way, the marine will try [[retreating]] from it to escape. If the projectile gets too close while running from it, they might try to duck under it, to try and throw it off.
+
+## Behind cover
+If a marine is sitting behind cover, they can still dodge by just hiding behind cover again until the incoming projectile goes away.
