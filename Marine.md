@@ -78,7 +78,7 @@ Features that aren't major enough to warrant their own page.
 Marines don't all look exactly the same, they can spawn with slight variations in both height and width (But to a lesser extent). This is primarily a visual effect, so it doesn't affect their actual hitbox for example, but if a spawned marine is sufficiently tall or wide, they'll get an +5 health bonus, this effect stacks too, so marines that are both tall and wide have +10 health compared to normal.
 
 ## Fast monsters
-When -fastmonsters is enabled or the specific marine is marked as fast. In addition firing faster bullets (They will move at 219 m/s instead of 186 m/s), and moving slightly fast. They will be able to reload and climb obstacles twice as fast.
+When -fastmonsters is enabled or the specific marine is marked as fast. In addition firing faster bullets (They will move at 219 m/s instead of 186 m/s), and moving slightly fast. They will be able to reload and climb obstacles twice as fast. And they also always try to dodge in the opposite direction of where incoming projectiles are heading, instead of having a small chance of jumping _towards_ them by accident.
 
 Their reload and climb speed is also affected much more obscure [_SlowMonsters_](https://zdoom.org/wiki/MAPINFO/Skill_definition#SlowMonsters) mode.
 
