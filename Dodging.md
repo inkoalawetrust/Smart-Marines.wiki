@@ -7,6 +7,8 @@ Also, if the projectile is coming from behind them, they will only be able to de
 If the marine decides to dodge a projectile. They will do so by jumping to the left or right of it, depending on which direction is AWAY from the projectile, however, if the marine isn't set to fast (Through +ALWAYSFAST or sv_fastmonsters), they also have a small chance of making a mistake and jumping towards the projectile accidentally.
 
 However, they also check if each direction they're jumping at is actually valid, for example, if there's a wall to their left, they'll only jump to the right, because that's the only direction they can actually jump to, if the space they're in has both their left and right blocked, they will not try dodging at all since they can't.
+### Attacking
+[[See here|Ranged-attacks#firing-mid-dodge]]
 
 ## Homing projectiles
 > Note: Detecting the actual vanilla Revenant rockets might be finnicky due to John Carmack implementing its' homing behavior in the worst way he could've thought of. This mainly works well with projectiles actually marked with +SEEKERMISSILE.
