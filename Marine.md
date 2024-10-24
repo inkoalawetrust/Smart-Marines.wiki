@@ -97,6 +97,9 @@ Marines with berserk packs in their inventories will do 4 to 10 times as much me
 ### Night vision/Light amp goggles
 Marines with night vision goggles will gain the effects of the [+SEEINVISIBLE](https://zdoom.org/wiki/Actor_flags#SEEINVISIBLE) flag, allowing them to immediately see shadow actors (i.e a player with a blursphere), and see past things with [+SHADOWBLOCK](https://zdoom.org/wiki/Actor_flags#SHADOWBLOCK), such as smoke screens.
 
+## Using things
+If there's no danger nearby. When a marine goes up to a monster usable line like a door or a lift, instead of continuing to walk around, they will stop and wait for the door or lift to finish moving before continuing to move.
+
 ## Alias classes
 The mod also included the following sub-classes of marines. The only difference between these and the normal marine is what they're equipped with. These are mainly just meant for if you're just spawning marines from the console. Since user variables can't be set through the console.
 
