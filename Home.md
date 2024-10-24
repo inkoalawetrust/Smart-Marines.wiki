@@ -1,4 +1,4 @@
-> NOTE: This wiki might have portions that end up becoming out of date with future releases! Also, this wiki does NOT list almost any technical info on how the marines' code works.
+> NOTE: This wiki might have portions that end up becoming out of date with future releases! Or I may have simply forgotten to document some minor features that were added before the making of the wiki. Also, this wiki does NOT list almost any technical info on how the marines' code works.
 
 Smart Marines are a drop in mod resource for mapsets and mods, that adds a very smart marine NPC, among a few other things, (And more NPCs in the future) to GZDoom.
 
