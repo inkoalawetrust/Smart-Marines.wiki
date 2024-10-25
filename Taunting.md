@@ -2,7 +2,7 @@
 
 When marines kill a very powerful enemy target NPC, such as a Cyberdemon, or an enemy player, they (By default) have a 1/4 chance to play a taunt animation. If they managed to kill their powerful target by meleeing them to death, they will be twice as likely to taunt. If there is still danger around however, they will not risk taunting their dead enemy. Marines will also stop taunting if a threat appears.
 
-The chance of them doing a taunt can be controlled with the [[User_TauntChance|User variables]] variable.
+The chance of them doing a taunt can be controlled with the [[User_TauntChance|User-variables#user_tauntchance]] variable.
 
 Marines have the following taunts:
 ## Wave 1 and 2
