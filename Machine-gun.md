@@ -2,7 +2,7 @@
 #### Class name: SM_MGTurret
 ![](https://github.com/inkoalawetrust/Smart-Marines/blob/main/Sprites/Emplacements/Machine%20Gun/MTURA2A8.png) ![](https://github.com/inkoalawetrust/Smart-Marines/blob/main/Sprites/Emplacements/Machine%20Gun/MTURG0.png)
 
-The machine gun turret is a dual 12.7mm machine gun with a fire rate of 700 rounds per minute. For reference, the real world M2HB has a fire rate of 450 to 600 RPM. It can be used by both the marines (And other KAI humanoid) AND players.
+The machine gun turret is a dual 12.7mm machine gun with a fire rate of 700 rounds per minute. For reference, the real world M2HB has a fire rate of 450 to 600 RPM. It can be used by both the marines (And other KAI humanoid) AND players. Each bullet does 25-40 damage, and a single machine gun can kill a Cyberdemon with 5-7 seconds of sustained fire.
 
 ## Collision
 Players and NPCs can go straight through the turret when it is not in use.
