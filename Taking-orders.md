@@ -1,6 +1,6 @@
 ![](https://github.com/inkoalawetrust/Smart-Marines/blob/main/Wiki/Ordering.png)
 
-Marines can take orders by having the player go up to them and press use on them (Unless the marine has User_IgnoreOrders). When used, they will cycle between following whoever ordered them to follow (In this case, you), wandering aimlessly, and standing still. Ordering marines with this method will also cause them to play a radio sound and show a little text over their head with the order they're now following.
+Marines can take orders by having the player go up to them and press use on them (Unless the marine has [[User_IgnoreOrders|User-variables#user_ignoreorders]]). When used, they will cycle between following whoever ordered them to follow (In this case, you), wandering aimlessly, and standing still. Ordering marines with this method will also cause them to play a radio sound and show a little text over their head with the order they're now following.
 
 NPC orders are only relevant when the marine is idle, and don't really affect their behavior when they are chasing and attacking things.
 
