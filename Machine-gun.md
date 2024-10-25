@@ -53,4 +53,4 @@ When a player is manning the turret, they have access to the following abilities
 ## When not in use by marines
 ![](https://github.com/inkoalawetrust/KAI/blob/main/WikiFiles/Emplacements.png)
 ###### Two turrets being manned by a player with a custom skin, and a non-marine humanoid NPC.
-If the turret is not being used by a marine, but another KAI humanoid or a player. Then the turret will use the non-marine operators' sprite instead of the marines' sprites for making it appear that the current operator is using the gun.
+If the turret is not being used by a marine, but another KAI humanoid or a player (Who isn't just a stock DoomPlayer class). Then the turret will use the non-marine operators' sprite instead of the marines' sprites for making it appear that the current operator is using the gun.
