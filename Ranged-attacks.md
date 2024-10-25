@@ -94,7 +94,7 @@ Produces a smaller explosion with 192 damage and a 192MU radius on the ground. A
 ![](https://github.com/inkoalawetrust/Smart-Marines/blob/main/Sprites/Projectiles/Grenades/SMGRE0.png)
 
 #### Conditions
-Marines will sometime just randomly decide to throw a smoke grenade at an enemy or a crowd, as long as the target is not able to see straight through the smoke. But unlike the other two grenade types, they mostly use smoke grenades when [[retreating]].
+Marines will sometime just randomly decide to throw a smoke grenade at an enemy or a crowd, as long as the target is not able to see straight through the smoke. But unlike the other two grenade types, they mostly use smoke grenades when [[retreating|Retreating#smoke-grenades]].
 
 #### Effect
 Produces a smoke screen of [+SHADOWBLOCK](https://zdoom.org/wiki/Actor_flags#SHADOWBLOCK) smoke particles, that make enemies trying to fire through them get a serious aim penalty. Making it hard for them to shoot at whatever is in, or on the other side of the smoke.
