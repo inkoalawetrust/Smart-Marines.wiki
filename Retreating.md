@@ -17,7 +17,7 @@ Marines that are [[taking cover]] will not run away to reload.
 ### [[Smoke grenades|Ranged-attacks#smoke-grenade]]
 Marines are fairly likely to throw a smoke grenade before running away, to try and cover themselves from incoming fire, unless the target the smokescreen is intended for can see right through it.
 
-### Allies
+### [[Allies|Group mechanics]]
 While the threat level of the marines' target determines how far they run off. The amount of running they'll do will also be lower based on how many NPCs and players friendly to them are around a 512 map unit radius* of the marine. And how powerful each ally is. i.e if there's 10 friendly Zombiemen around the marine, they will still run away more than if there was another marine or two around them, since the other marines are more powerful allies than the Zombie fodder
 
 *For allies that are part of an NPC group that the marine is also in, the marine will search in a 1024MU radius instead. So squadmates will count even if they're further away than non-squadmates.
@@ -34,7 +34,7 @@ Marines will run away from KAI hazard zones. This is kind of a broad definition,
 - [Enemy MVP vehicle attacks being aimed at them](https://github.com/inkoalawetrust/Military-Vehicles-Pack/wiki).
 - Burning MVP vehicles that they're close to, so they won't get burnt by the flames.
 - MVP vehicles that can run over and kill them such as the [MBT](https://github.com/inkoalawetrust/Military-Vehicles-Pack/wiki/Main-Battle-Tank).
-- From any enemy operated [[machine gun turrets]] being aimed at them. Regardless of if the operator is an enemy marine, some other enemy KAI humanoid, or an enemy player.
+- From any enemy operated [[machine gun]] turrets being aimed at them. Regardless of if the operator is an enemy marine, some other enemy KAI humanoid, or an enemy player.
 - Generally run away from any sufficiently dangerous KAI hazard zone, such as zones placed on the map itself.
 
 ### Being aimed at by other marines
