@@ -1,6 +1,6 @@
 ![](https://github.com/inkoalawetrust/Smart-Marines/blob/main/Wiki/Parkour.png)
 
-Marines have several movement options that normal monsters do not possess. This page will cover each of them. They can also all be disabled with the [[User_NoParkour|User variables]] user variable. And individual moves can be disabled with the [[Action restrictor]].
+Marines have several movement options that normal monsters do not possess. This page will cover each of them. They can also all be disabled with the [[User_NoParkour|User-variables#user_noparkour]] user variable. And individual moves can be disabled with the [[Action restrictor]].
 
 ## Climbing
 Marines can climb over blocking actors, 3D floors, sectors, and 3D middle textures. Allowing them to get over obstacles that'd stop other NPCs. They can only climb to ledges that are 98 map units tall or shorter. If the ledge is 61.6 map units tall or shorter, marines can climb it as-is. If it's taller than that however, they will first jump up to reach it, and grab it, THEN climb. Also, if -fastmonsters is enabled, they will be able to climb up twice as fast, while if SlowMonsters is enabled, they'll climb up only half as fast.
