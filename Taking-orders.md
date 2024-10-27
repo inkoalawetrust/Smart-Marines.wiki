@@ -7,3 +7,6 @@ NPC orders are only relevant when the marine is idle, and don't really affect th
 In addition, if the MVP is loaded, the [radio](https://github.com/inkoalawetrust/Military-Vehicles-Pack/wiki/Radio) can also order them, and will do so regardless of User_IgnoreOrders.
 
 Being KAI NPCs, marines can also be ordered by map scripts using [ACS_SetNPCOrder](https://github.com/inkoalawetrust/KAI/wiki/AI-functions#acs_setnpcorder).
+
+# [[Groups|Group_mechanics]]
+If a marine is a member of a [[squad|Group_mechanics#marine-squads]], pressing use on them will make them also join your group, in addition to changing their order as above. If the marine is the _leader_ of the squad, all the member marines will have the leaders' current order propagate to then. i.e if you order a squad leader to wander around, both the leader and all other marine members will switch to wandering around.
