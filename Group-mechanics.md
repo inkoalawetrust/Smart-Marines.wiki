@@ -22,9 +22,7 @@ Marines can be set up together in custom squads, which allows them to move aroun
   - Group: Generic fallback, this should never really happen.
 
 ## Vehicle squads
-//TODO: Write documentation for vehicle led marine groups on the MVP wiki.
-
-[[See this section on the MVP documentation.|example.com]]
+[[See this section on the MVP documentation.|https://github.com/inkoalawetrust/Military-Vehicles-Pack/wiki/Vehicle-groups]]
 
 ## Creating a marine squad
 Creating an [[NPC group|https://github.com/inkoalawetrust/KAI/wiki/NPC-groups]] for marines works the same as making any other NPC group. The only difference is that you create an "SM_MarineSquad" class instead. Like this:
