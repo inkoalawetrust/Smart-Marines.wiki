@@ -20,5 +20,5 @@ If already behind cover, marines will only leave if:
 
 - They haven't seen any living enemies in a few seconds.
 - If their target has come really close to their cover or is straight up behind it.
-- If they are near a sufficiently dangerous hazard. (TODO: Add link to section on the TBD retreating article on how they avoid hazard zones)
+- [[If they are near a sufficiently dangerous hazard.|Retreating#hazards]]
 - If the cover is compromised, such as if a destructible prop they were behind broke or is very low on health, if a sector lowered. Or if it's a flying monster that is so high over them now that their hip level is no longer covered.
