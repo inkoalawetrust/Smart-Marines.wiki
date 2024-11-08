@@ -3,7 +3,7 @@
 Marines can detect and run away from things that endanger them, such as their own grenades, other marines aiming at them (If low on health) (And other [KAI hazard zones](https://github.com/inkoalawetrust/KAI/wiki/Hazard-system), such as [MVP attacks](https://github.com/inkoalawetrust/Military-Vehicles-Pack/wiki)), dangerous enemies, when they need to reload, etc.
 
 # When retreating
-Marines that are currently retreating will do so for a set amount of times (That is usually calculated based on the severity of the threat). When marines are running away, they will try to avoid any nearby obstacles in their way, and will also actively search for corners to run behind where they'll be safe, so if say a marine is running away down a street, and there's an alleyway to their left, they should begun running towards the alleyway to their left for cover.
+Marines that are currently retreating will do so for a set amount of times (That is usually calculated based on the severity of the threat). When marines are running away, they will try to avoid any nearby obstacles in their way, and will also actively search for corners to run behind where they'll be safe, so if say a marine is running away down a street, and there's an alleyway to their left, they should begun running towards the alleyway to their left for cover. Marines will also retreat less (Or not at all) based on a very basic check of how crammed by level geometry the area around them is, which should generally prevent them from doing things like running away for 10 seconds inside a small room.
 
 # Reasons
 This section lists all the major things that cause marines to try and run away.
