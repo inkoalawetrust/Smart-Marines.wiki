@@ -78,9 +78,15 @@ Features that aren't major enough to warrant their own page.
 Marines don't all look exactly the same, they can spawn with slight variations in both height and width (But to a lesser extent). This is primarily a visual effect, so it doesn't affect their actual hitbox for example, but if a spawned marine is sufficiently tall or wide, they'll get an +5 health bonus, this effect stacks too, so marines that are both tall and wide have +10 health compared to normal.
 
 ## Fast monsters
-When -fastmonsters is enabled or the specific marine is marked as fast. In addition firing faster bullets (They will move at 219 m/s instead of 186 m/s), and moving slightly fast. They will be able to reload and climb obstacles twice as fast. And they also always try to dodge in the opposite direction of where incoming projectiles are heading, instead of having a small chance of jumping _towards_ them by accident.
+When -fastmonsters is enabled or the specific marine is marked as fast.
 
-Their reload and climb speed is also affected much more obscure [_SlowMonsters_](https://zdoom.org/wiki/MAPINFO/Skill_definition#SlowMonsters) mode.
+- Marines will shoot faster bullets (They will move at 219 m/s instead of 186 m/s).
+- Will fire twice as frequently.
+- They will move slightly faster than normal.
+- They will be able to reload and climb obstacles twice as fast.
+- They always try to dodge in the opposite direction of where incoming projectiles are heading, instead of having a small chance of jumping _towards_ them by accident.
+
+Their reload and climb speed is also affected by the much more obscure [_SlowMonsters_](https://zdoom.org/wiki/MAPINFO/Skill_definition#SlowMonsters) mode. It also makes them take more time between firing their gun.
 
 ## Custom obituaries
 Marines have a variety of obituaries that will print when they kill a player, be it by accident or because they're an enemy. That is to say, they have different obituaries for if they shoot you, punt you into orbit, blow you up with a grenade, kill you with a grenades' shrapnel in particular, etc.
