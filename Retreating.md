@@ -48,3 +48,6 @@ Marines will run away a bit after throwing any explosive grenade to stay out of 
 
 ## Walking around
 Marines, particularly when idle, will simply walk around hazards that are marked as [HAZARD_LOW](https://github.com/inkoalawetrust/KAI/wiki/HazardInfo#level) and below, unless they're down to a third of their starting health or less. In which case they'll just treat the hazard as something to run around, even if weak, since they themselves are currently weak.
+
+# Keeping distance
+In addition to turning around and running away, marines will also try to back off from ranged enemies, this depends on how powerful the ranged enemy is, for example, they'll begin back off from farther if they're moving towards a Baron of Hell than a Revenant.
