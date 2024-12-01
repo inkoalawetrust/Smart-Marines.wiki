@@ -1,7 +1,7 @@
 Certain behaviors on the marines can be customized or turned off entirely using user variables. This page is a list of all marine user variables and what they do.
 
 ### User_Color
-The color of the marine, the marines have the following available colors (Case insensitive): Red, Gray, White, Black, Blue, Yellow, Orange, Pink, DarkGreen. And 2 special color types, Default ([No color translation](https://zdoom.org/wiki/Translation)), and Random (Picks one of the aforementioned colors, including just keeping the marine the standard green).
+The color of the marine, the marines have the following available colors (Case insensitive): Red, Gray, White, Black, Blue, Yellow, Orange, Pink, DarkGreen, DarkRed. And 2 special color types, Default ([No color translation](https://zdoom.org/wiki/Translation)), and Random (Picks one of the aforementioned colors, including just keeping the marine the standard green).
 ### User_Armor
 By default, marines wear the vanilla [GreenArmor](https://zdoom.org/wiki/Classes:GreenArmor). But this variable can be used to give them a different armor item class upon spawning, such as giving them [BlueArmor](https://zdoom.org/wiki/Classes:BlueArmor) instead, or any custom armor item class you might want them to wear. If the user variable is set as a single space, or set to "None" or "Nothing", the marine will spawn unarmored.
 ### User_IgnoreOrders
