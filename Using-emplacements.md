@@ -1,6 +1,6 @@
 ![](https://github.com/inkoalawetrust/Smart-Marines/blob/main/Sprites/Emplacements/Machine%20Gun/MTURB2B8.png)
 
-Marines can use the [[emplacements]] that are included in the mod. Allowing them to do way more damage to their enemies than they otherwise could with their own handheld weapons.
+Marines can use the [[emplacements]] that are included in the mod. Allowing them to do way more damage to their enemies than they otherwise could with their own handheld weapons. Turning off emplacement usage can be done by settings [[User_TurretDelay|User-variables#user_turretdelay]] to -1, or using an [[Action restrictor]].
 
 ## When they use emplacements
 When in combat. Marines will use the closest emplacement they find in a radius of 768 map units if it meets the following conditions:
