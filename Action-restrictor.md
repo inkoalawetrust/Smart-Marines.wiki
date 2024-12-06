@@ -33,5 +33,7 @@ Marines will never heal nearby allies.
 Marines will not alert friendly KAI humanoids like other marines of the target they switched to.
 ## User_NoReloadRun
 Marines will not retreat at all to reload. No matter how dangerous their target is.
+## User_NoEmplacements
+Marines will not use KAI emplacements.
 ## User_CheckSight
 Special variable. If this enabled, marines in range of the restrictor will ALSO need to have a line of sight to said restrictor for the latter to block whatever actions it is set to block.
