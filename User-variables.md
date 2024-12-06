@@ -28,3 +28,5 @@ How likely the marine is to taunt a powerful NPC or player after killing them, f
 Prevents marines from needing to reload by making firing their rifles not spend magazine ammo.
 ### User_AllyClip
 Makes marines able to phase straight through NPCs and players friendly to them.
+### User_DodgeRange
+The range, in map units. In which a projectile has to be within the marine for them to consider if they should dodge it or not. Setting this to -1 turns off dodging entirely.
