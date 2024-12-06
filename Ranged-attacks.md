@@ -41,6 +41,8 @@ If their reloading is interrupted after they threw away their previous magazine,
 
 When marines are idle, they will reload their rifle if it's at half ammo or less to have more ammo next time they attack something.
 
+Marines can be made to not need to reload by turning on [[User_NoReload|User-variables#user_noreload]].
+
 ### Visually aiming up and down
 ![](https://github.com/inkoalawetrust/Smart-Marines/blob/main/Sprites/Attacks/Range/Aiming/MARFN2N8.png)![](https://github.com/inkoalawetrust/Smart-Marines/blob/main/Sprites/Attacks/Range/Aiming/MARFO2O8.png)![](https://github.com/inkoalawetrust/Smart-Marines/blob/main/Sprites/Attacks/Range/Aiming/MARFV2.png)![](https://github.com/inkoalawetrust/Smart-Marines/blob/main/Sprites/Attacks/Range/Aiming/MARFX2X8.png)![](https://github.com/inkoalawetrust/Smart-Marines/blob/main/Sprites/Attacks/Range/Aiming/MARFR2R8.png)![](https://github.com/inkoalawetrust/Smart-Marines/blob/main/Sprites/Attacks/Range/Aiming/MARFS2S8.png)
 
