@@ -24,3 +24,7 @@ A rough multiplier for how far marines run away from danger to reload. The highe
 How long, in tics, it'll take for the marine to try entering another KAI emplacement (Such as the [[machine gun]]) after exiting it. Default is 280 tics (8 seconds).
 ### User_TauntChance
 How likely the marine is to taunt a powerful NPC or player after killing them, from 0 to 255, default is 64. If they killed them with a melee attack, they'll be twice as likely than the normal taunt chance, to do a taunt. i.e normally there's a 1/4 chance to taunt, but it becomes 1/2 if they killed their powerful victim with melee.
+### User_NoReload
+Prevents marines from needing to reload by making firing their rifles not spend magazine ammo.
+### User_AllyClip
+Makes marines able to phase straight through NPCs and players friendly to them.
