@@ -1,7 +1,9 @@
 ![](https://github.com/inkoalawetrust/Smart-Marines/blob/main/Wiki/Dodging.png)
 
-Marines have the ability to dodge the strongest projectile heading their way. When a projectile is roughly heading towards the marine and is within 384 map units of them. They will check if the projectile is fired from a friendly NPC or player, if it is, they will only dodge it if it does as much or more damage than half the marines' health. Otherwise, they'll dodge it regardless of how much damage it does. They don't try dodging projectiles that won't harm them.
+Marines have the ability to dodge the strongest projectile heading their way. When a projectile is roughly heading towards the marine and is within 384 map units of them (By default, see below). They will check if the projectile is fired from a friendly NPC or player, if it is, they will only dodge it if it does as much or more damage than half the marines' health. Otherwise, they'll dodge it regardless of how much damage it does. They don't try dodging projectiles that won't harm them.
 Also, if the projectile is coming from behind them, they will only be able to detect and avoid it if it's within 128MU of them or so.
+
+The distance in which marines check for projectiles can be changed (Or used to turn dodging off entirely for the specific marine) with [[User_DodgeRange|User-variables#user_dodgerange]].
 
 ## The actual dodge
 If the marine decides to dodge a projectile. They will do so by jumping to the left or right of it, depending on which direction is AWAY from the projectile, however, if the marine isn't set to fast (Through +ALWAYSFAST or sv_fastmonsters), they also have a small chance of making a mistake and jumping towards the projectile accidentally.
