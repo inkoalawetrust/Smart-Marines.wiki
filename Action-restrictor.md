@@ -35,5 +35,7 @@ Marines will not alert friendly KAI humanoids like other marines of the target t
 Marines will not retreat at all to reload. No matter how dangerous their target is.
 ## User_NoEmplacements
 Marines will not use KAI emplacements.
+## User_NoSmokescreens
+Marines will not throw smoke grenades before retreating to reload.
 ## User_CheckSight
 Special variable. If this enabled, marines in range of the restrictor will ALSO need to have a line of sight to said restrictor for the latter to block whatever actions it is set to block.
