@@ -15,7 +15,7 @@ The overall duration of a marines retreating to reload can be configured (Or tur
 Marines that are [[taking cover]] will not run away to reload.
 
 ### [[Smoke grenades|Ranged-attacks#smoke-grenade]]
-Marines are fairly likely to throw a smoke grenade before running away, to try and cover themselves from incoming fire, unless the target the smokescreen is intended for can see right through it.
+Marines are fairly likely to throw a smoke grenade before running away, to try and cover themselves from incoming fire, unless the target the smokescreen is intended for can see right through it. Or using them for this purpose [[is restricted|Action restrictor#user_nosmokescreens]]
 
 ### [[Allies|Group mechanics]]
 While the threat level of the marines' target determines how far they run off. The amount of running they'll do will also be lower based on how many NPCs and players friendly to them are around a 512 map unit radius* of the marine. And how powerful each ally is. i.e if there's 10 friendly Zombiemen around the marine, they will still run away more than if there was another marine or two around them, since the other marines are more powerful allies than the Zombie fodder
