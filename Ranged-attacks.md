@@ -59,7 +59,7 @@ Marines will sometimes fire while kneeling or lying down, in fact, while they ki
 ## General grenade conditions
 Marines will not throw any grenades offensively if their target is over 1024 map units away, or is flying over their heads. Or if the line of fire to said target is bad (Works more less like for the rifle, no allies in the way, nothing that would stop the grenade).
 
-Marines are also more likely to throw grenades based on how resilient their target actually is to their rifles. So if the above conditions are met. And they're firing at something that's highly resilient to their bullets, they'll be a lot more likely to throw a grenade at it instead.
+Marines are also more likely to throw grenades based on how resilient their target actually is to their rifles. So if the above conditions are met. And they're firing at something that's highly resilient to their bullets, they'll be a lot more likely to throw a grenade at it instead. When they decide to throw a smoke or stun grenade, they're also more likely to throw it if their target is really slow.
 
 They are ALSO more likely to throw a grenade based on how many enemies would be caught in the blast (And also how powerful those enemies are), for example, if an Imp they're targeting is surrounded by another 20 Imps that'd be caught in a blast, they'll be more likely to throw a grenade at it.
 If a more powerful enemy like a Baron of Hell is in the blast zone, they'll be even more likely to throw one.
