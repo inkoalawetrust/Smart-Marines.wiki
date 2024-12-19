@@ -64,7 +64,7 @@ Marines are also more likely to throw grenades based on how resilient their targ
 They are ALSO more likely to throw a grenade based on how many enemies would be caught in the blast (And also how powerful those enemies are), for example, if an Imp they're targeting is surrounded by another 20 Imps that'd be caught in a blast, they'll be more likely to throw a grenade at it.
 If a more powerful enemy like a Baron of Hell is in the blast zone, they'll be even more likely to throw one.
 
-However, that can be offset based on how many allies would also be caught in the blast, ESPECIALLY players. This doesn't apply to smoke grenades since they're non lethal.
+However, that can be offset based on how many allies would also be caught in the blast, ESPECIALLY players. This doesn't apply to smoke and stun grenades since they're non lethal.
 
 When marines throw any grenades offensively, it will cause other nearby marines in a 512 map unit radius around the thrower to wait a few seconds before they throw their own grenade, so marines won't do something like dogpile 20 grenades on a single Imp. _However_, if the marines' target is really powerful, they will not tell the other marines in the vicinity to wait to throw another grenade. So marines WILL dogpile on something like a Cyberdemon to kill it ASAP.
 
@@ -96,7 +96,7 @@ Produces a smaller explosion with 192 damage and a 192MU radius on the ground. A
 ![](https://github.com/inkoalawetrust/Smart-Marines/blob/main/Sprites/Projectiles/Grenades/SMGRE0.png)
 
 #### Conditions
-Marines will sometime just randomly decide to throw a smoke grenade at an enemy or a crowd, as long as the target is not able to see straight through the smoke. But unlike the other two grenade types, they mostly use smoke grenades when [[retreating|Retreating#smoke-grenades]].
+Marines will sometimes just randomly decide to throw a smoke grenade at an enemy or a crowd, as long as the target is not able to see straight through the smoke. But unlike the other two grenade types, they mostly use smoke grenades when [[retreating|Retreating#smoke-grenades]].
 
 #### Effect
 Produces a smoke screen of [+SHADOWBLOCK](https://zdoom.org/wiki/Actor_flags#SHADOWBLOCK) smoke particles, that make enemies trying to fire through them get a serious aim penalty. Making it hard for them to shoot at whatever is in, or on the other side of the smoke.
