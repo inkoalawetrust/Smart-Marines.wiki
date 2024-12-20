@@ -6,6 +6,16 @@ Unlike vanilla Doom monsters, they move and behave VERY differently, running awa
 
 This wiki serves as a reference for all the noteworthy features that the marines have. With some details on how they work (i.e marines will determine how far to run away from an enemy based on how dangerous they are).
 
+### CVARs
+All the CVARs available for the mod.
+
+#### SM_Disable_DoShadowblock
+By default, the mod turns on +DOSHADOWBLOCK on monsters that don't have it on, this is needed to make the [[smoke grenades|Ranged-attacks#smoke-grenade]] work on all monsters.
+#### SM_DumbHitCheck
+Makes the marines use a dumber, and hopefully slightly faster, purely math based algorithm for [[determining what fire mode to use given the enemies' size and distance|Ranged-attacks#fire-modes]].
+#### SM_FlashbangSound
+Makes the marines' [[flashbangs|Ranged-attacks#flashbang]] play the high pitched tinnitus sound that is so common in games. On by default, can be turned off if it's too painful and/or annoying.
+
 # FAQ
 ## I have some question for the marines themselves
 Make sure to read the wiki, that's what it's for.
