@@ -6,7 +6,7 @@ The marines' most common attack, when firing their rifle, marines can also lead 
 ### Fire modes
 Marines fire their rifle in 3 fire modes, single shot, 3 round burst, and full auto. What fire mod they use is mainly determined by how likely they're to hit their target (Or other enemies).
 
-Normally marines determine this by actually firing imaginary shots at enemies and seeing which ones hit, however that can be turned off with SM_DumbHitCheck, and replaced with a simpler check. Either way, this is effectively a smart distance calculation, so generally, they won't fire full auto at say, 4096 map units away simply because they eyeballed it and determined that most of those full auto shots just won't land.
+Normally marines determine this by actually firing imaginary shots at enemies and seeing which ones hit, however that can be turned off with [[SM_DumbHitCheck | https://github.com/inkoalawetrust/Smart-Marines/wiki#sm_dumbhitcheck]], and replaced with a simpler check. Either way, this is effectively a smart distance calculation, so generally, they won't fire full auto at say, 4096 map units away simply because they eyeballed it and determined that most of those full auto shots just won't land.
 
 > Note: If you want to, you can actually view the imaginary bullets they fire by setting KAI_DebugHitChance to true in the console.
 #### Full auto
@@ -96,7 +96,16 @@ Produces a smaller explosion with 192 damage and a 192MU radius on the ground. A
 ![](https://github.com/inkoalawetrust/Smart-Marines/blob/main/Sprites/Projectiles/Grenades/SMGRE0.png)
 
 #### Conditions
-Marines will sometimes just randomly decide to throw a smoke grenade at an enemy or a crowd, as long as the target is not able to see straight through the smoke. But unlike the other two grenade types, they mostly use smoke grenades when [[retreating|Retreating#smoke-grenades]].
+Marines will sometimes just rarely decide to throw a smoke grenade at an enemy or a crowd, as long as the target is not able to see straight through the smoke. But unlike the other two grenade types, they mostly use smoke grenades when [[retreating|Retreating#smoke-grenades]].
 
 #### Effect
 Produces a smoke screen of [+SHADOWBLOCK](https://zdoom.org/wiki/Actor_flags#SHADOWBLOCK) smoke particles, that make enemies trying to fire through them get a serious aim penalty. Making it hard for them to shoot at whatever is in, or on the other side of the smoke.
+
+### Flashbang
+![](https://github.com/inkoalawetrust/Smart-Marines/blob/main/Sprites/Projectiles/Grenades/SMGRG0.png)
+
+#### Conditions
+Marines will sometimes just randomly decide to throw a flashbang at an enemy or a crowd, as long as the target is not is not a bleeding actor with 1000+ health, or a +NOBLOOD actor (Like a robot) with 200+ health. They are especially fond of using them against otherwise invulnerable enemies like players in god mode, since it's one of their one viable retaliation methods against invincible enemies.
+
+#### Effect
+Flashes a very bright yellow light strobe, and painlocks any enemies with 1000 health or less (For +NOBLOOD actors, this is 200 health or less). It also plays a pitched ringing sound that lowers in volume over time ([[And can be turned off entirely | https://github.com/inkoalawetrust/Smart-Marines/wiki#sm_flashbangsound]]), and flashes the players' screen white.
