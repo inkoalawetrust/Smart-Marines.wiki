@@ -39,7 +39,7 @@ Marines will sometimes use the "Grenade" voice type in place of the generic "Haz
 Marines will utter the "TurretIn" voice type when they enter any KAI emplacement, such as the [[Machine gun]].
 
 # Setting up your own voice packs
-For information on writing custom voice packs [[check here|Voice-system#kai_voices]]. This page already lists both the built-in and custom voice types the marines use. If you don't have voice lines for a particular type or just don't want them, you can simply not add them in your custom voice. Once done, you can set the marines' [[User_Voice|User-variables#user_voice]] to the name of your pack, and they will begin speaking in that pack.
+For information on writing custom voice packs [[check here|https://github.com/inkoalawetrust/KAI/wiki/Voice-system#kai_voices]]. This page already lists both the built-in and custom voice types the marines use. If you don't have voice lines for a particular type or just don't want them, you can simply not add them in your custom voice. Once done, you can set the marines' [[User_Voice|User-variables#user_voice]] to the name of your pack, and they will begin speaking in that pack.
 
 Below is the default HECU voice pack that they have, as reference:
 ```
