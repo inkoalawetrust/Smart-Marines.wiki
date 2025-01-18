@@ -30,3 +30,5 @@ Prevents marines from needing to reload by making firing their rifles not spend 
 Makes marines able to phase straight through NPCs and players friendly to them.
 ### User_DodgeRange
 The range, in map units. In which a projectile has to be within the marine for them to consider if they should dodge it or not. Setting this to -1 turns off dodging entirely.
+### User_Voice
+[[The KAI voice pack that the marines look for when wanting to comment on a specific event.|Speaking]] The marines already come with an "HECU" voice pack that you can use to make them sound like HECU infantry from Half-Life 1. Otherwise, you could include a mod pack with a custom [[KAI_VOICES|https://github.com/inkoalawetrust/KAI/wiki/Voice-system#kai_voices]] lump that defines another voice pack to put here.
