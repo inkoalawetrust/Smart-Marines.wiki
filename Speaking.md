@@ -6,7 +6,7 @@
 Events that marines will comment on, and what KAI voice type they use to do so.
 
 ## Seeing enemies
-Marines use the "See" voice type whenever they see an enemy NPC or player.
+Marines use the "See" voice type whenever they see an enemy NPC or player. If the pack has a "PlayerSee" type defined, they will use that when seeing players specifically.
 
 ## Wandering around
 Marines that are aimlessly wandering around will use the "Idle" voice type randomly.
@@ -14,11 +14,15 @@ Marines that are aimlessly wandering around will use the "Idle" voice type rando
 ## An ally nearby or in a [[group|Group-mechanics]] has died or been resurrected
 Marines will comment on allies within a 512MU radius of them (Or allies they share a group with) dying, or being resurrected. When an ally dies, they use the "AllyDeath" voice type, when an ally is resurrected again, they use the "AllyRevive" voice type.
 
+If the pack has an "AllyPlayerDeath" type defined, they will use that type in place of the generic one when a player ally is killed.
+
 > [!TIP]
 > Commenting on an ally in a group dying or reviving only works with groups not marked with NPCGRP_NOMEMBERALERT.
 
 ## Being scared of really dangerous enemies
 When marines are scared off by a really dangerous enemy and run away from them (i.e too close to a Cyberdemon or enemy player with god mode), hey will utter their "Fear" voice type.
+
+If the pack has an "PlayerFear" type defined, they will use that type in place of the generic one.
 
 ## [[Running from hazards|Retreating#hazards]]
 Marines will shout one of their "Hazard" voice type lines when running away from any KAI hazard they are in range of.
@@ -27,7 +31,7 @@ Marines will shout one of their "Hazard" voice type lines when running away from
 Marines will say the "OrderChange" voice type when their order is changed by anything.
 
 ## Joining an NPC group
-Marines will say the "GroupJoin" voice type when they enter an NPC group.
+Marines will say the "GroupJoin" voice type when they enter an NPC group. This voice type will take precedence over them speaking when simply being bossed around.
 
 # Custom speech types
 Marines also have some custom voice types that they use.
