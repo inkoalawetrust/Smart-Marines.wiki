@@ -14,6 +14,7 @@
     - [[Healing allies]]
     - [[Alerting allies]]
     - [[Using emplacements]]
+    - [[Speaking]]
     - [[Taunting]]
     - [[User variables]]
 * [[Emplacements]]
