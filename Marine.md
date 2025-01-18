@@ -59,6 +59,11 @@ Idle marines can decide to give stimpacks to wounded nearby allies, both NPCs an
 ### [[Alerting allies]]
 When a marine acquires a new target, they will alert every KAI humanoid (Such as other marines) in a range defined by [[User_AlertRange|User variables]] around them, which is 512 map units by default. Making them begin chasing the marines' target as well. Allies that already have a target will not be alerted because they're busy already. In addition, the KAI_Humanoid members of any groups the marine is part of will be alerted too, regardless of range.
 
+### [[Speaking]]
+![](https://github.com/inkoalawetrust/Smart-Marines/blob/main/Wiki/Voices.png)
+
+Marines can use [[voice packs|https://github.com/inkoalawetrust/KAI/wiki/Voice-system]] (If one is given to them through [[User_Voice|User-variables#user_voice]]), which allows them to comment on particular events like seeing an enemy, an ally dying nearby, being ordered, etcetera.
+
 ### [[Using emplacements]]
 ![](https://github.com/inkoalawetrust/Smart-Marines/blob/main/Sprites/Emplacements/Machine%20Gun/MTURB2B8.png)
 
@@ -67,7 +72,7 @@ Marines can use the emplacements such as the [[Machine gun]] turrets. They will 
 ### [[Taunting]]
 ![](https://github.com/inkoalawetrust/Smart-Marines/blob/main/Wiki/Taunting.png)
 
-When marines kill a very powerful enemy target NPC, such as Cyberdemon, or an enemy player, they (By default) have a 1/4 chance to play a taunt animation. If they managed to kill their powerful target by meleeing them to death, they will be twice as likely to taunt. If there is still danger around however, they will not risk taunting their dead enemy.
+When marines kill a very powerful enemy target NPC, such as Cyberdemon, or an enemy player, they (By default) have a 1/4 chance to play a taunt animation and laugh, or play a taunt voice line if available. If they managed to kill their powerful target by meleeing them to death, they will be twice as likely to taunt. If there is still danger around however, they will not risk taunting their dead enemy.
 
 # Miscellaneous features
 Features that aren't major enough to warrant their own page.
