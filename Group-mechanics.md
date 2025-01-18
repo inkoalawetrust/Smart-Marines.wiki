@@ -12,6 +12,7 @@ Marines can be set up together in custom squads, which allows them to move aroun
 - [[When checking for allies around them, to determine how far they should run away to reload. Marines will check twice as far for fellow squadmates than random nearby allies.|Retreating#allies]]
 - [[When alerting allies of a target, marines in a group will alert their squadmates of their target regardless of distance|Alerting allies]]
 - When a squad leader dies, the next most powerful NPC or player in the group are picked as the leader.
+- [[Marines in groups will comment on an ally in that group dying or being resurrected.|Speaking]]
 - Player-led squads, mainly created, by marines [[taking orders]] from said player. Use a group naming scheme that goes like "(Player name)'s X", where X is a unit size name based on how many members the group has, i.e "inkoalawetrust's Platoon"
   - Regiment: 1000+ members
   - Battalion: 300+ members
