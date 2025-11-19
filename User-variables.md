@@ -11,7 +11,7 @@ If true, the marine will never drop [[their rifle|The rifle]] when killed.
 ### User_NoParkour
 If true, the marine will not be able to climb, jump and crouch. And instead be mainly restricted to moving like a normal monster.
 ### User_HealCooldown
-How long it takes for the marine to be able to heal an ally again, after they have already healed someone. This is in SECONDS, not tics! Default is 40 seconds between heals.
+How long it takes for the marine to be able to heal an ally again, after they have already healed someone. This is in SECONDS, not tics! Default is 40 seconds between heals. Setting this to -1 turns off healing.
 ### User_NoCover
 If on, marines will never take cover from enemies when on the offensive.
 ### User_AlertRange
